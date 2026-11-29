@@ -27,8 +27,8 @@ Keyboard: **↑/↓** move, **Enter** paste, **Del** delete, **Ctrl+P** pin/unpi
 ## Install
 
 ```bash
-cd "clipboard for linux"
-chmod +x install.sh
+git clone https://github.com/RezaTabrizii/clipboard-for-linux.git
+cd clipboard-for-linux
 ./install.sh
 ```
 
