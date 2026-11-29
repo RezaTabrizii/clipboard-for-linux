@@ -82,6 +82,10 @@ clipboard-history --quit   stop the service
 clipboard-history-toggle   fast show / hide (used by Super+V)
 ```
 
+## License
+
+[MIT](LICENSE). Free to use, change and share.
+
 ## Not included
 
 The Windows 11 emoji, GIF and symbol tabs, and cloud sync between devices. Ubuntu already has an emoji picker: press **Ctrl+.** in GTK apps.
