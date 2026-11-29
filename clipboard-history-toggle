@@ -1,0 +1,8 @@
+#!/bin/sh
+# Bound to Super+V. Asks the running service to show/hide the window
+# (fast, no Python start-up); starts the service if it is not running.
+gdbus call --session --dest io.github.ClipboardHistory \
+    --object-path /io/github/ClipboardHistory \
+    --method org.gtk.Actions.Activate "'toggle'" "@av []" "@a{sv} {}" \
+    >/dev/null 2>&1 && exit 0
+exec "$(dirname "$(readlink -f "$0")")/clipboard-history" --show
