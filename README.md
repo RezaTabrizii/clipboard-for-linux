@@ -2,6 +2,10 @@
 
 This works like the Windows clipboard (**Win+V**). Press **Super+V** to see what you copied recently, then click an item to paste it.
 
+![Clipboard History in light and dark mode](screenshots/preview.png)
+
+*Light and dark mode. The theme follows Ubuntu's Appearance setting.*
+
 ## Features
 
 | Windows clipboard | Here |
